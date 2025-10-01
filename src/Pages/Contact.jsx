@@ -5,28 +5,6 @@ import { FaPhone, FaEnvelope, FaMapMarkerAlt, FaClock, FaGraduationCap } from 'r
 const Contact = () => {
   return (
     <div className="min-h-screen bg-gray-50">
-      {/* Hero Section */}
-      <section className="bg-gradient-to-br from-gray-900 via-purple-900 to-indigo-900 text-white py-20">
-        <div className="container mx-auto px-4 text-center">
-          <motion.h1 
-            className="text-4xl md:text-6xl font-extrabold mb-6"
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-          >
-            Contact <span className="bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent">Matrix Foundatex</span>
-          </motion.h1>
-          <motion.p 
-            className="text-xl text-gray-300 max-w-2xl mx-auto"
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-          >
-            Get in touch with us for any queries about our coaching programs
-          </motion.p>
-        </div>
-      </section>
-
       {/* Contact Information Section */}
       <section className="py-20 px-4">
         <div className="max-w-7xl mx-auto">
@@ -82,6 +60,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <h3 className="text-xl font-bold text-gray-900 mb-2">Email Address</h3>
+                    <p className="text-lg text-gray-800 font-semibold mb-2">md@matrixfoundatex.com</p>
                     <p className="text-lg text-gray-800 font-semibold mb-2">rvengasseryrajiv@gmail.com</p>
                     <p className="text-gray-600">Quick response within 2 hours</p>
                   </div>
@@ -129,7 +108,7 @@ const Contact = () => {
                   </motion.a>
 
                   <motion.a
-                    href="mailto:rvengasseryrajiv@gmail.com"
+                    href="mailto:md@matrixfoundatex.com"
                     className="flex items-center justify-between p-4 bg-white/10 rounded-xl hover:bg-white/20 transition-all duration-300 group"
                     whileHover={{ scale: 1.02 }}
                   >
@@ -139,7 +118,7 @@ const Contact = () => {
                       </div>
                       <span className="font-semibold">Send Email</span>
                     </div>
-                    <span className="text-cyan-300 text-sm">rvengasseryrajiv@gmail.com</span>
+                    <span className="text-cyan-300 text-sm">md@matrixfoundatex.com</span>
                   </motion.a>
                 </div>
 
@@ -222,7 +201,7 @@ const Contact = () => {
               ></iframe>
             </div>
             
-            <div className="p-6 bg-gradient-to-r from-gray-900 to-purple-900 text-white">
+            {/* <div className="p-6 bg-gradient-to-r from-gray-900 to-purple-900 text-white">
               <div className="flex flex-col md:flex-row justify-between items-center">
                 <div>
                   <h3 className="text-xl font-bold mb-2">Matrix Foundatex</h3>
@@ -237,7 +216,7 @@ const Contact = () => {
                   <span>Get Directions</span>
                 </motion.a>
               </div>
-            </div>
+            </div> */}
           </motion.div>
         </div>
       </section>

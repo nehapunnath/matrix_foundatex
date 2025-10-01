@@ -6,17 +6,17 @@ const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   const quickLinks = [
-    { name: "Home", href: "#home" },
-    { name: "About", href: "#about" },
-    { name: "Services", href: "#services" },
-    { name: "Contact", href: "#contact" }
+    { name: "Home", href: "/" },
+    { name: "About", href: "/about" },
+    { name: "Services", href: "/services" },
+    { name: "Contact", href: "/contact" }
   ];
 
   const programs = [
-    { name: "CA Foundation", href: "#ca-foundation" },
-    { name: "NEET / IIT-JEE", href: "#neet-jee" },
-    { name: "MAT + SAT", href: "#mat-sat" },
-    { name: "NDA Coaching", href: "#nda" }
+    { name: "CA Foundation", href: "/programs" },
+    { name: "NEET / IIT-JEE", href: "/programs" },
+    { name: "MAT + SAT", href: "/programs" },
+    { name: "NDA Coaching", href: "/programs" }
   ];
 
   const contactInfo = [
@@ -30,16 +30,16 @@ const Footer = () => {
     },
     {
       icon: <FaEnvelope className="text-lg" />,
-      text: "rvengasseryrajiv@gmail.com"
+      text: "rvengasseryrajiv@gmail.com | md@matrixfoundatex.com"
     }
   ];
 
-  const socialLinks = [
-    { icon: <FaFacebook />, href: "#", name: "Facebook" },
-    { icon: <FaTwitter />, href: "#", name: "Twitter" },
-    { icon: <FaInstagram />, href: "#", name: "Instagram" },
-    { icon: <FaLinkedin />, href: "#", name: "LinkedIn" }
-  ];
+  // const socialLinks = [
+  //   { icon: <FaFacebook />, href: "#", name: "Facebook" },
+  //   { icon: <FaTwitter />, href: "#", name: "Twitter" },
+  //   { icon: <FaInstagram />, href: "#", name: "Instagram" },
+  //   { icon: <FaLinkedin />, href: "#", name: "LinkedIn" }
+  // ];
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -149,7 +149,7 @@ const Footer = () => {
               </div>
 
               {/* Social Links */}
-              <div className="mt-8">
+              {/* <div className="mt-8">
                 <h4 className="font-semibold mb-4 text-cyan-200">Follow Us</h4>
                 <div className="flex space-x-4">
                   {socialLinks.map((social) => (
@@ -166,7 +166,7 @@ const Footer = () => {
                     </motion.a>
                   ))}
                 </div>
-              </div>
+              </div> */}
             </motion.div>
           </motion.div>
         </div>
